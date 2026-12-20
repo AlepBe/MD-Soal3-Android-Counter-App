@@ -4,7 +4,7 @@
 ![Dart](https://img.shields.io/badge/Dart-3.14.3-0175C2?logo=dart&logoColor=white)
 ![Material 3](https://img.shields.io/badge/UI-Material%203-2563EB)
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
-![Release](https://img.shields.io/badge/Release-v1.0.0-0F172A)
+[![Release v1.0.0](https://img.shields.io/badge/APK%20Release-v1.0.0-0F172A?logo=github)](https://github.com/AlepBe/MD-Soal3-Android-Counter-App/releases/tag/v1.0.0)
 
 ## 1. Application Description
 
@@ -27,8 +27,8 @@ This project was developed to fulfill **Problem 3 (Case Study II: Android Counte
 | :--- | :--- |
 | **Framework** | Flutter `3.50.3` (Stable Channel) |
 | **Programming Language** | Dart `3.14.3` |
-| **Design System** | Material 3 (`useMaterial3: true`) |
-| **State Management** | Flutter built-in `setState()` |
+| **Design System** | Material 3 (`useMaterial3: true`, `package:material_ui/material_ui.dart`) |
+| **State Management** | Flutter built-in `setState()` (`StatefulWidget`) |
 | **Target Platform** | Android (verified on **Google Pixel 7** Emulator) |
 | **Testing & Linting** | `flutter_test`, `flutter_lints` |
 
@@ -59,7 +59,7 @@ Every state update automatically evaluates the current integer parity using `_co
 ## 5. Project Structure
 
 ```text
-counter_app/
+MD-Soal3-Android-Counter-App/
 ├── android/                             # Native Android Gradle & manifest configuration
 ├── lib/
 │   ├── main.dart                        # Application entry point, Material 3 theme, and counter state logic
@@ -73,7 +73,9 @@ counter_app/
 │   └── reset_screen.png
 ├── test/
 │   └── widget_test.dart                 # Automated widget & responsive layout test suite
+├── .gitignore                           # Git ignore rules for build caches, local configs, and secrets
 ├── analysis_options.yaml                # Dart analyzer and lint rules
+├── github.txt                           # Public GitHub repository URL for submission
 ├── pubspec.yaml                         # Project metadata and Flutter dependencies
 ├── pubspec.lock                         # Locked dependency versions for reproducible builds
 └── README.md                            # Project documentation
@@ -123,18 +125,21 @@ All screenshots below were captured directly from the running application on the
 
 ---
 
-## 8. Building the Release APK
+## 8. APK Release (`v1.0.0`) & Building From Source
 
-To generate an optimized production Android APK:
+### Pre-Built APK Download (`v1.0.0`)
+- **Direct APK Download (`app-release.apk`)**: [https://github.com/AlepBe/MD-Soal3-Android-Counter-App/releases/download/v1.0.0/app-release.apk](https://github.com/AlepBe/MD-Soal3-Android-Counter-App/releases/download/v1.0.0/app-release.apk)
+- **GitHub Release Page (`v1.0.0`)**: [https://github.com/AlepBe/MD-Soal3-Android-Counter-App/releases/tag/v1.0.0](https://github.com/AlepBe/MD-Soal3-Android-Counter-App/releases/tag/v1.0.0)
+
+### Building the Release APK Manually
+To build an optimized production Android APK from source:
 
 ```bash
 flutter build apk --release
 ```
 
-Once the build completes, the compiled release APK is located at:
+Once the build completes, the generated APK is saved at:
 
 ```text
 build/app/outputs/flutter-apk/app-release.apk
 ```
-
-You can also download the pre-built **`app-release.apk`** directly from the [**GitHub Releases (`v1.0.0`)**](https://github.com/AlepBe/MD-Soal3-Android-Counter-App/releases/tag/v1.0.0) page.

@@ -46,3 +46,11 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Environment variables & sensitive credentials
+.env
+.env.*
+*.pem
+*.key
+local.properties
+.gradle/
